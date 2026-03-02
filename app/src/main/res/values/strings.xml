@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Погода</string>
+
+    <string name="title">Открытие прогноза погоды</string>
+
+    <string name="city_label">Город</string>
+    <string name="period_label">Период</string>
+
+    <string name="start_date">Начало периода</string>
+    <string name="choose_date">Выбрать дату</string>
+
+    <string name="site">Сайт</string>
+    <string name="site_yandex">Я.Погода</string>
+    <string name="site_gismeteo">Гисметео</string>
+
+    <string name="btn_open">Открыть в браузере</string>
+    <string name="link_preview">Ссылка:</string>
+
+    <string name="toast_no_browser">Нет приложения для открытия ссылки</string>
+</resources>
